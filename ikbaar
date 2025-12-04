@@ -1,0 +1,12 @@
+{
+  "ikbarmandiraja-ux-001": {
+    "hwid": "5149aa3ec158682f3b20",
+    "active": true,
+    "expires": "2026-12-31"
+  },
+  "inggasafian15-ux-002": {
+    "hwid": "PUT_HWID_2",
+    "active": true,
+    "expires": "2026-12-31"
+  }
+}
